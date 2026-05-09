@@ -1,0 +1,17 @@
+# Unreal build output — never commit these
+Binaries/
+Build/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Visual Studio files — each dev generates their own
+*.sln
+*.suo
+*.opensdf
+*.sdf
+.vs/
+
+# OS noise
+Thumbs.db
+.DS_Store
